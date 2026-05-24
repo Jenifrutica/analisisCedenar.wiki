@@ -27,13 +27,8 @@ El proyecto aborda la modernización y optimización del proceso de toma de lect
 
 
 Para facilitar la revisión metodológica de este taller final, la documentación se encuentra organizada secuencialmente a través del menú lateral en los siguientes bloques:
-
-* 1. Introducción, Requerimientos e Historias de Usuario: Contiene la introducción del problema, los objetivos del sistema, la matriz de requerimientos funcionales y no funcionales , junto al Product Backlog administrado de forma ágil mediante GitHub Issues.
-
-* 2. Arquitectura Empresarial (ArchiMate): Presenta el modelado de Arquitectura Empresarial utilizando el estándar ArchiMate, detallando la alineación entre las capas de negocio, aplicación y tecnología de la empresa.
-
-* 3. Modelado Estático (UML): Detalla la estructura de datos, los componentes lógicos y los nodos físicos de despliegue bajo el estándar UML.
-
-* 4. Modelado Dinámico (UML): Ilustra los casos de uso, flujos de procesos, diagramas de interacción y el ciclo de vida de los estados de las entidades del negocio.
-
-* 5. Design Thinking, Validación y Código: Expone el análisis estratégico mediante el framework de Design Thinking , el prototipo interactivo de alta fidelidad y el código ejecutable planteado para la lógica de negocio central.
+1. Introducción, Requerimientos e Historias de Usuario: Contiene la introducción del problema, los objetivos del sistema, la matriz de requerimientos funcionales y no funcionales , junto al Product Backlog administrado de forma ágil mediante GitHub Issues.
+2. Arquitectura Empresarial (ArchiMate): Presenta el modelado de Arquitectura Empresarial utilizando el estándar ArchiMate, detallando la alineación entre las capas de negocio, aplicación y tecnología de la empresa.
+3. Modelado Estático (UML): Detalla la estructura de datos, los componentes lógicos y los nodos físicos de despliegue bajo el estándar UML.
+4. Modelado Dinámico (UML): Ilustra los casos de uso, flujos de procesos, diagramas de interacción y el ciclo de vida de los estados de las entidades del negocio.
+5. Design Thinking, Validación y Código: Expone el análisis estratégico mediante el framework de Design Thinking , el prototipo interactivo de alta fidelidad y el código ejecutable planteado para la lógica de negocio central.
