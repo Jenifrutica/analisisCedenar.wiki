@@ -1,7 +1,6 @@
 # Sistema de Automatización de Lecturas - CEDENAR
 
-[cite_start]Bienvenido a la documentación técnica oficial del proyecto final para el curso de **Análisis de Software** de la **Universidad Cooperativa de Colombia (Campus Pasto)**[cite: 2, 3]. 
-
+Bienvenido a la documentación técnica oficial del proyecto final para el curso de **Análisis de Software** de la **Universidad Cooperativa de Colombia (Campus Pasto)**
 Este espacio ha sido diseñado bajo la filosofía *Docs-as-Code* para centralizar la elucidación de requerimientos, el modelado de arquitectura y el diseño conceptual del software planteado como solución a la problemática de captura de datos de las Centrales Eléctricas de Nariño (CEDENAR).
 
 ---
@@ -13,9 +12,9 @@ Este espacio ha sido diseñado bajo la filosofía *Docs-as-Code* para centraliza
 * **Cristhian Santiago Parra Erazo**
 * **Juan Camilo Lopez Diaz**
 
-[cite_start]**Docente:** Oscar Andrés Osorio [cite: 37]  
-[cite_start]**Programa:** Ingeniería de Software [cite: 3]  
-[cite_start]**Institución:** Universidad Cooperativa de Colombia [cite: 1]  
+**Docente:** Oscar Andrés Osorio  
+**Programa:** Ingeniería de Software  
+**Institución:** Universidad Cooperativa de Colombia 
 
 ---
 
@@ -26,11 +25,15 @@ El proyecto aborda la modernización y optimización del proceso de toma de lect
 
 ##  Guía de Navegación de la Wiki
 
+
 Para facilitar la revisión metodológica de este taller final, la documentación se encuentra organizada secuencialmente a través del menú lateral en los siguientes bloques:
 
-* **1. Fase de Elucidación:** Contiene la introducción del problema, los objetivos del sistema, la matriz de requerimientos funcionales y no funcionales (MoSCoW), junto al Product Backlog administrado mediante GitHub Issues.
-* **2. [cite_start]Arquitectura de Enterprise:** Presenta el modelado de Arquitectura Empresarial utilizando el estándar **ArchiMate**, detallando la alineación entre las capas de negocio, aplicación y tecnología[cite: 23].
-* **3. [cite_start]Diseño de Software (UML):** Dividido en dos secciones independientes para una visualización limpia bajo el estándar UML 2.5.1[cite: 15, 16]:
-  * **Modelado Estático:** Estructura de datos, componentes lógicos y nodos físicos de despliegue[cite: 18, 19].
-  * [cite_start]**Modelado Dinámico:** Casos de uso, flujos de procesos, diagramas de interacción y el ciclo de vida de los estados del negocio[cite: 20, 21].
-* **4. [cite_start]Prototipado y Validación:** Expone el análisis estratégico mediante el framework de **Design Thinking**, el prototipo interactivo de alta fidelidad y el código ejecutable de la lógica de negocio central[cite: 26, 27, 28].
+* 1. Introducción, Requerimientos e Historias de Usuario: Contiene la introducción del problema, los objetivos del sistema, la matriz de requerimientos funcionales y no funcionales , junto al Product Backlog administrado de forma ágil mediante GitHub Issues.
+
+* 2. Arquitectura Empresarial (ArchiMate): Presenta el modelado de Arquitectura Empresarial utilizando el estándar ArchiMate, detallando la alineación entre las capas de negocio, aplicación y tecnología de la empresa.
+
+* 3. Modelado Estático (UML): Detalla la estructura de datos, los componentes lógicos y los nodos físicos de despliegue bajo el estándar UML.
+
+* 4. Modelado Dinámico (UML): Ilustra los casos de uso, flujos de procesos, diagramas de interacción y el ciclo de vida de los estados de las entidades del negocio.
+
+* 5. Design Thinking, Validación y Código: Expone el análisis estratégico mediante el framework de Design Thinking , el prototipo interactivo de alta fidelidad y el código ejecutable planteado para la lógica de negocio central.
